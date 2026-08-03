@@ -135,9 +135,12 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 const TERMS = [];
 function registerTerm(t) { TERMS.push(t); }
 </script>
-<!-- 학기 추가: 파일을 만들고 아래에 한 줄 넣으면 끝입니다 -->
-<script src="data-2026-3.js"></script>
-<script src="data-2026-4.js"></script>
+<!-- 학기 추가: 파일을 만들고 아래에 한 줄 넣으면 끝입니다.
+     ?v= 숫자는 브라우저 캐시 무효화용입니다.
+     데이터 파일을 새로 올릴 때마다 그 파일의 숫자만 1 올려주세요.
+     올리지 않으면 브라우저가 예전 파일을 계속 보여줍니다. -->
+<script src="data-2026-3.js?v=1"></script>
+<script src="data-2026-4.js?v=2"></script>
 <script>
 let MEDIA = [], DATA = {}, COLORS = {};
 
